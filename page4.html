@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Template - Utilizar como modelo</title>
+    <link rel="stylesheet" href="base.css" />
+
+    <style>
+       ul {
+        list-style: none;
+        flex-direction: column;
+        background-color: #0c6693;
+        padding: 0;
+        margin: 0;
+        display: flex;
+      }
+
+      li {
+        margin: 0;
+      }
+      a {
+        display: block;
+        padding: 10px 10px;
+        color: white;
+        text-decoration: none;
+      }
+      a:hover {
+        background-color: #555;
+      }
+      .btn {
+        background-color: #26ade0;
+        color: white;
+        padding: 10px 15px;
+        text-decoration: none;
+        border-radius: 5px;
+        width: 10px;
+        height: 10px;
+      }
+      a.btn{
+        border-radius: 10%;
+      }
+
+      html,
+      body {
+        margin: 0;
+      }
+      body {
+        background-color: #f1f1f1;
+        display: flex;
+        justify-content: center;
+        font-family: "Poppins", sans-serif;
+      }
+
+      .wrapper {
+        width: 100%;
+        margin: 0;
+        display: flex;
+        background-color: aquamarine;
+      }
+      .main {
+        display: flex;
+        flex-flow: column;
+        width: 100%;
+        
+      }
+
+      .menu {
+        width: 15%;
+        background-color: #0b9cac;
+        border-radius: 1%;
+      }
+      .header {
+        background-color: rgb(5, 108, 108);
+        min-height: 100px;
+        width: 100%;
+        border-radius: 1%;
+      }
+      .content {
+        background-color: white;
+        line-height: 1.6;
+        padding: 40px;
+      }
+
+      .content h2 {
+        font-size: 28px;
+        color: #303c75;
+        margin-bottom: 20px;
+      }
+
+      .content p {
+        font-size: 16px;
+        color: #333;
+        margin-bottom: 15px;
+      }
+
+      .footer {
+        background-color: #add8e6;
+        min-height: 200px;
+      }
+    
+
+    </style>
+  </head>
+  <body>
+    <div class="wrapper">
+      <div class="menu">
+        <!-- Aqui vai o seu menu -->
+        <ul>
+          <li>
+            <a href="http://127.0.0.1:5500/Page1.html"><button>Voltar ao inicio</button></a
+            >
+          </li>
+        </ul>
+      </div>
+
+      <div class="main">
+        <div class="header">
+          <img src="https://blog.coegoiania.com.br/wp-content/uploads/2025/09/Tipos-De-Fisioterapia.webp"  width=100%>
+        </div>
+
+        <div class="content">
+          <h2>Fique por dentro de nossas atualizações</h2>
+          <p><u><strong> Os telefones de contato:</strong></u></p>
+          <p><u><strong>(99)9999-999:</strong></p>
+          <p><u><strong>São Paulo</strong></u></p>
+
+          <iframe src="https://www.google.com/maps/place/Ita%C3%BA+Cultural/@-23.5703605,-46.6484571,17z/data=!3m2!4b1!5s0x94ce59bde5b4c847:0x312210d607ed1398!4m6!3m5!1s0x94ce50f9dbd1272f:0x8bc1681b5bd5b3be!8m2!3d-23.5703654!4d-46.6458822!16s%2Fg%2F122_sjjy?entry=ttu&g_ep=EgoyMDI2MDMzMS4wIKXMDSoASAFQAw%3D%3D" frameborder="0"></iframe>
+          <form class="btt" onsubmit=""  method="get">
+          <label for="Nome">Nome:</label> <input type="text"> <br>
+          <label for="Email"> Email:</label> <input type="email"> <br>
+          <label for="Assunto">Assunto</label> <input type="text"> <br>
+          <label for="Mensagem">Mensagem</label> <input type="text"> <br>
+          <button class="btn-enviar" type="submit">Enviar</button>
+          <button class="btn-limpar" type="reset">Limpar</button>
+          
+
+        
+        </form>
+
+        </div>
+        <div class="footer">
+         <p>Clínica de Fisioterapia Vida & Movimento</p>
+        <p>Cuidando da sua saúde e bem-estar</p>
+
+        <p>📍 Rua Exemplo, 123 – São Paulo/SP</p>
+        <p>📞 (11) 99999-9999</p>
+        <p>📧 contato@vidamovimento.com.br</p>
+
+        <p>CREFITO: 000000-F</p>
+        <p>Atendimento com hora marcada</p>
+        </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

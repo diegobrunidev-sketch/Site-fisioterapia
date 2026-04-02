@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Template - Utilizar como modelo</title>
+    <link rel="stylesheet" href="base.css" />
+
+    <style>
+      ul {
+        list-style: none;
+        flex-direction: column;
+        background-color: #0c6693;
+        padding: 0;
+        margin: 0;
+        display: flex;
+      }
+
+      li {
+        margin: 0;
+      }
+      a {
+        display: block;
+        padding: 10px 10px;
+        color: white;
+        text-decoration: none;
+      }
+      a:hover {
+        background-color: #555;
+      }
+      .btn {
+        background-color: #26ade0;
+        color: white;
+        padding: 10px 15px;
+        text-decoration: none;
+        border-radius: 5px;
+        width: 10px;
+        height: 10px;
+      }
+
+      html,
+      body {
+        margin: 0;
+      }
+      body {
+        background-color: #f1f1f1;
+        display: flex;
+        justify-content: center;
+        font-family: "Poppins", sans-serif;
+      }
+
+      .wrapper {
+        width: 100%;
+        margin: 0;
+        display: flex;
+        background-color: aquamarine;
+      }
+      .main {
+        display: flex;
+        flex-flow: column;
+        width: 100%;
+        
+      }
+
+      .menu {
+        width: 15%;
+        background-color: #0b9cac;
+        border-radius: 1%;
+      }
+      .header {
+        background-color: rgb(5, 108, 108);
+        min-height: 100px;
+        width: 100%;
+        border-radius: 1%;
+      }
+      .content {
+        background-color: white;
+        line-height: 1.6;
+        padding: 40px;
+      }
+
+      .content h2 {
+        font-size: 28px;
+        color: #303c75;
+        margin-bottom: 20px;
+      }
+
+      .content p {
+        font-size: 16px;
+        color: #333;
+        margin-bottom: 15px;
+      }
+
+      .footer {
+        background-color: #add8e6;
+        min-height: 200px;
+        
+      }
+      .footer p{
+        column-rule: #0b9cac;
+        
+      }
+       
+
+
+      table{
+            -webkit-box-shadow: 5px 2px 5px 0px #161616; 
+             box-shadow: 5px 2px 5px 0px #161616;
+        }
+        table thead th{
+            background-color:#303c75;
+            color: aliceblue;
+        }
+        table tbody tr:nth-child(even) td{
+            background-color: antiquewhite;
+
+        }
+
+        table tbody tr:hover td{
+            background-color: darkgrey;
+            cursor: pointer;
+
+        }
+
+    </style>
+  </head>
+  <body>
+    <div class="wrapper">
+      <div class="menu">
+        <!-- Aqui vai o seu menu -->
+        <ul>
+          <li>
+            <a href="http://127.0.0.1:5500/Page1.html"><button>Voltar ao inicio</button></a
+            >
+          </li>
+        </ul>
+      </div>
+
+      <div class="main">
+        <div class="header">
+          <img src="https://blog.ulbra.br/wp-content/uploads/2022/02/4-motivos-para-cursar-Fisioterapia.jpg" width= 100% alt="">
+          />
+          <!-- Aqui vai o seu header -->
+        </div>
+         <h2>Nossos serviços</h2>
+         <p>Tratamento de lesões musculares, articulares e ósseas, com foco na recuperação dos movimentos, 
+          alívio da dor e melhora da funcionalidade do paciente.</p>
+          <p>Tratamento de lesões musculares, articulares e ósseas, com foco na recuperação dos movimentos, 
+          alívio da dor e melhora da funcionalidade do paciente.</p>
+          <p>Atendimento voltado ao alívio de dores persistentes, 
+          utilizando técnicas modernas para melhorar a qualidade de vida e reduzir limitações no dia a dia.</p>
+          <p>Método que promove fortalecimento muscular, melhora da postura, equilíbrio e flexibilidade,
+             sendo indicado tanto para prevenção quanto reabilitação.</p>
+         <div class="content">
+         <table sumary="Esta tabela se refere a idade dos alocados nela"  width="500" heigth="500" align="center">
+        <thead>
+            <tr>
+                <th colspan="3">Horarios de funcionamento</th>
+            </tr>        
+            <th title="Nome Completo">Serviços</th>
+            <th title="Insira sua idade">Segunda a sexta</th>
+            <th title="Insira a sua altura">Feriados</th>
+        </tr>
+        </thead>
+
+        <tbody>
+        <tr id="1">
+            <td>Lesão musculares</td>
+            <td>8h as 19h</td>
+            <td>8h as 14</td>
+        </tr>
+
+
+        <tr id="2">
+            <td>Funcionalidade</td>
+            <td>8h as 19h</td>
+            <td>8h as 14</td>            
+        </tr>
+
+        <tr id="3">
+            <td>Atendimento Alivio e dores</td>
+            <td>8h as 19h</td>
+            <td>8h as 14</td>
+        </tr>
+
+
+        <tr id="4">
+            <td>Fortalecimento muscular</td>
+            <td>8h as 19h</td>
+            <td>8h as 14</td>            
+        </tr>
+
+        </tbody>
+
+       
+      </table>
+        </div>
+         
+        <div class="footer">
+         <p>Clínica de Fisioterapia Vida & Movimento</p>
+        <p>Cuidando da sua saúde e bem-estar</p>
+
+        <p>📍 Rua Exemplo, 123 – São Paulo/SP</p>
+        <p>📞 (11) 99999-9999</p>
+        <p>📧 contato@vidamovimento.com.br</p>
+
+        <p>CREFITO: 000000-F</p>
+        <p>Atendimento com hora marcada</p>
+        </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
