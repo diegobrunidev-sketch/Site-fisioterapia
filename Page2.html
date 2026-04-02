@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Template - Utilizar como modelo</title>
+    <link rel="stylesheet" href="base.css" />
+
+    <style>
+      ul {
+        list-style: none;
+        flex-direction: column;
+        background-color: #0c6693;
+        padding: 0;
+        margin: 0;
+        display: flex;
+      }
+
+      li {
+        margin: 0;
+      }
+      a {
+        display: block;
+        padding: 10px 10px;
+        color: white;
+        text-decoration: none;
+      }
+      a:hover {
+        background-color: #555;
+      }
+      .btn {
+        background-color: #26ade0;
+        color: white;
+        padding: 10px 15px;
+        text-decoration: none;
+        border-radius: 5px;
+        width: 10px;
+        height: 10px;
+      }
+
+      html,
+      body {
+        margin: 0;
+      }
+      body {
+        background-color: #f1f1f1;
+        display: flex;
+        justify-content: center;
+        font-family: "Poppins", sans-serif;
+      }
+
+      .wrapper {
+        width: 100%;
+        margin: 0;
+        display: flex;
+        background-color: aquamarine;
+      }
+      .main {
+        display: flex;
+        flex-flow: column;
+        width: 100%;
+      }
+
+      .menu {
+        width: 15%;
+        background-color: #0b9cac;
+      }
+      .header {
+        background-color: rgb(5, 108, 108);
+        min-height: 100px;
+        width: 100%;
+      }
+      .content {
+        background-color: white;
+        line-height: 1.6;
+        padding: 40px;
+      }
+
+      .content h2 {
+        font-size: 28px;
+        color: #303c75;
+        margin-bottom: 20px;
+      }
+
+      .content p {
+        font-size: 16px;
+        color: #333;
+        margin-bottom: 15px;
+      }
+
+      .footer {
+        background-color: #add8e6;
+        min-height: 200px;
+      }
+
+      .imgs {
+        filter: brightness(0.95);
+        max-width: 110px;
+        background-color: transparent;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrapper">
+      <div class="menu">
+        <!-- Aqui vai o seu menu -->
+        <ul>
+          <li>
+            <a href="http://127.0.0.1:5500/Page1.html"
+              ><button>Menu Inicial</button></a
+            >
+          </li>
+        </ul>
+      </div>
+
+      <div class="main">
+        <div class="header">
+          <img src="https://estaticos.animaeducacao.com.br/medias/20251103150112/como-e-o-curso-de-fisioterapia.webp" width=100% alt="">
+           
+          />
+          <!-- Aqui vai o seu header -->
+        </div>
+
+        <div class="content">
+          <h2>Sobre a nossa clínica</h2>
+
+          <p>
+            Fundada com o propósito de promover saúde, bem-estar e qualidade de
+            vida, a nossa clínica de fisioterapia nasceu do ideal de oferecer um
+            atendimento humanizado, acolhedor e eficiente. Desde os primeiros
+            atendimentos, nosso compromisso sempre foi olhar para cada paciente
+            de forma única, compreendendo suas necessidades, limitações e
+            objetivos.
+          </p>
+
+          <p>
+            Ao longo do tempo, a clínica se desenvolveu e se fortaleceu,
+            tornando-se um espaço de confiança para aqueles que buscam
+            reabilitação física e melhoria na qualidade de vida. Esse
+            crescimento é resultado da dedicação constante à excelência, do
+            investimento em atualização profissional e da busca por técnicas
+            modernas e eficazes dentro da fisioterapia.
+          </p>
+
+          <p>
+            Nossa equipe é composta por profissionais altamente capacitados, que
+            atuam com ética, responsabilidade e empatia. Acreditamos que o
+            processo de reabilitação vai além do tratamento físico, envolvendo
+            também o cuidado emocional e o incentivo contínuo ao paciente,
+            promovendo segurança e motivação durante toda a jornada de
+            recuperação.
+          </p>
+
+          <p>
+            Atuamos em diversas áreas da fisioterapia, com destaque para a
+            fisioterapia ortopédica, reabilitação pós-operatória e tratamento de
+            dores musculares e articulares. Cada tratamento é planejado de forma
+            individualizada, respeitando as condições e os objetivos de cada
+            paciente, com foco na recuperação funcional e na prevenção de novas
+            lesões.
+          </p>
+
+          <p>
+            Além dos atendimentos clínicos, oferecemos também sessões de
+            pilates, uma prática amplamente reconhecida pelos seus benefícios no
+            fortalecimento muscular, melhora da postura, equilíbrio e
+            flexibilidade. O pilates é indicado tanto para reabilitação quanto
+            para manutenção da saúde, sendo uma excelente ferramenta para
+            promover mais qualidade de vida no dia a dia.
+          </p>
+
+          <p>
+            Nosso espaço foi pensado para proporcionar conforto, tranquilidade e
+            segurança, criando um ambiente agradável e adequado para cada etapa
+            do tratamento. Trabalhamos com dedicação para garantir que cada
+            paciente se sinta acolhido desde o primeiro contato até a conclusão
+            do seu processo de recuperação.
+          </p>
+
+          <p>
+            Mais do que tratar sintomas, nosso objetivo é cuidar de pessoas,
+            promovendo saúde de forma completa e duradoura. Buscamos diariamente
+            oferecer resultados reais, ajudando nossos pacientes a retomarem
+            suas atividades com autonomia, confiança e bem-estar.
+          </p>
+        </div>
+
+       <div class="footer">
+         <p>Clínica de Fisioterapia Vida & Movimento</p>
+        <p>Cuidando da sua saúde e bem-estar</p>
+
+        <p>📍 Rua Exemplo, 123 – São Paulo/SP</p>
+        <p>📞 (11) 99999-9999</p>
+        <p>📧 contato@vidamovimento.com.br</p>
+
+        <p>CREFITO: 000000-F</p>
+        <p>Atendimento com hora marcada</p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

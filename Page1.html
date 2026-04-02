@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Template - Utilizar como modelo</title>
+    <link rel="stylesheet" href="base.css" />
+
+    <style>
+      ul {
+        list-style: none;
+        flex-direction: column;
+        background-color: #0c6693;
+        padding: 0;
+        margin: 0;
+        display: flex;
+      }
+
+      li {
+        margin: 0;
+      }
+      a {
+        display: block;
+        padding: 10px 10px;
+        color: white;
+        text-decoration: none;
+      }
+      a:hover {
+        background-color: #555;
+      }
+      .btn {
+        background-color: #26ade0;
+        color: white;
+        padding: 10px 15px;
+        text-decoration: none;
+        border-radius: 5px;
+        width: 10px;
+        height: 10px;
+      }
+      a.btn{
+        border-radius: 10%;
+      }
+
+      html,
+      body {
+        margin: 0;
+      }
+      body {
+        background-color: #f1f1f1;
+        display: flex;
+        justify-content: center;
+        font-family: "Poppins", sans-serif;
+      }
+
+      .wrapper {
+        width: 100%;
+        margin: 0;
+        display: flex;
+        background-color: aquamarine;
+      }
+      .main {
+        display: flex;
+        flex-flow: column;
+        width: 100%;
+        
+      }
+
+      .menu {
+        width: 15%;
+        background-color: #0b9cac;
+        border-radius: 1%;
+      }
+      .header {
+        background-color: rgb(5, 108, 108);
+        min-height: 100px;
+        width: 100%;
+        border-radius: 1%;
+      }
+      .content {
+        background-color: white;
+        line-height: 1.6;
+        padding: 40px;
+      }
+
+      .content h2 {
+        font-size: 28px;
+        color: #303c75;
+        margin-bottom: 20px;
+      }
+
+      .content p {
+        font-size: 16px;
+        color: #333;
+        margin-bottom: 15px;
+      }
+
+      .footer {
+        background-color: #add8e6;
+        min-height: 200px;
+      }
+
+
+    </style>
+  </head>
+  <body>
+    <div class="wrapper">
+      <div class="menu">
+        <!-- Aqui vai o seu menu -->
+        <ul>
+          <li>
+            <a href="http://127.0.0.1:5500/Page2.html"><button>Sobre a clinica</button></a
+            >
+          </li>
+          <li>
+            <a href="http://127.0.0.1:5500/page3.html"><button>Horário Atendimento</button> </a>
+          </li>
+          <li><a href="http://127.0.0.1:5500/Page4.html"> <button>Contato da Clinica</button> </a></li>
+        </ul>
+      </div>
+
+      <div class="main">
+        <div class="header">
+          <img src="https://www.novaveneza.sc.gov.br/uploads/sites/454/2023/11/Clinica-de-fisioterapia-Nova-Veneza_Lucas-Sabino.jpeg" width=100% alt="" >
+          <!-- Aqui vai o seu header -->
+        </div>
+
+        <div class="content">
+          <h2><u>Cline Fisio</u></h2>
+
+          <p>
+            Na nossa clínica de fisioterapia, oferecemos um atendimento completo
+            e personalizado, focado na prevenção, tratamento e reabilitação de
+            diversas condições físicas. Nossa equipe é formada por profissionais
+            qualificados, preparados para cuidar da sua saúde com atenção e
+            excelência.
+          </p>
+          <p>
+            Trabalhamos com fisioterapia ortopédica, recuperação pós-operatória
+            e tratamento de dores musculares e articulares, sempre utilizando
+            técnicas modernas e eficazes.
+          </p>
+          <p>
+            Além disso, contamos com sessões de pilates, que auxiliam no
+            fortalecimento muscular, melhora da postura, equilíbrio e qualidade
+            de vida. Nosso compromisso é proporcionar bem-estar e resultados
+            reais para cada paciente.
+          </p>
+        </div>
+
+        <div class="footer">
+         <p>Clínica de Fisioterapia Vida & Movimento</p>
+        <p>Cuidando da sua saúde e bem-estar</p>
+
+        <p>📍 Rua Exemplo, 123 – São Paulo/SP</p>
+        <p>📞 (11) 99999-9999</p>
+        <p>📧 contato@vidamovimento.com.br</p>
+
+        <p>CREFITO: 000000-F</p>
+        <p>Atendimento com hora marcada</p>
+        </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
